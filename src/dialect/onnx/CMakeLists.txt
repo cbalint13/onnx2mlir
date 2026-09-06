@@ -71,8 +71,10 @@ add_mlir_dialect_library(onnx2mlir_onnx_dialect
   DEPENDS
     MLIROnnxIncGen
     MLIROnnxInterfacesIncGen
-  LINK_LIBS PUBLIC
+  LINK_LIBS
     MLIR
+    onnx
+    onnx_proto
 )
 
 if(BUILD_PYTHON_BINDINGS)
