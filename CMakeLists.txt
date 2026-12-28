@@ -21,7 +21,7 @@ else()
   message(STATUS "Building STATIC libraries")
 endif()
 
-set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wextra -Werror -Wno-comment -Wno-unused-parameter -Wno-unused-but-set-variable -Wno-unused-function")
+set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wextra -Werror -Wno-comment -Wno-unused-parameter -Wno-unused-but-set-variable -Wno-unused-function -Wno-maybe-uninitialized")
 add_compile_options("-ffile-prefix-map=${CMAKE_SOURCE_DIR}/=")
 
 find_program(PYTHON3_EXECUTABLE NAMES python3 REQUIRED)
@@ -146,7 +146,7 @@ add_custom_target(docs
   COMMAND ${CMAKE_COMMAND} -E env
     "PYTHONPATH=${CMAKE_BINARY_DIR}/python:${CMAKE_SOURCE_DIR}/python"
     "PYTHONDONTWRITEBYTECODE=ON"
-    ${PYTHON_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tools/gen_onnx_coverge.py
+    ${PYTHON_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tools/gen_onnx_coverage.py
     coverage-onnx2linalg
   WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}/docs
   DEPENDS

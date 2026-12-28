@@ -57,7 +57,7 @@
   <text x='607' y='175' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>26</tspan>]</text>
   <rect x='675' y='135' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='742' y='160' text-anchor='middle' font-weight='bold' class='op-text'>BitShift</text>
-  <text x='742' y='175' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>11</tspan>]</text>
+  <text x='742' y='175' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>11</tspan>]</text>
   <rect x='0' y='185' width='135' height='50' fill='#ccffcc' stroke='gray' stroke-width='2'/>
   <text x='67' y='210' text-anchor='middle' font-weight='bold' class='op-text'>BitwiseAnd</text>
   <text x='67' y='225' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>18</tspan>]</text>
@@ -99,7 +99,7 @@
   <text x='67' y='325' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>18</tspan>]</text>
   <rect x='135' y='285' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='202' y='310' text-anchor='middle' font-weight='bold' class='op-text'>Compress</text>
-  <text x='202' y='325' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>11</tspan>, <tspan fill='gray'>9</tspan>]</text>
+  <text x='202' y='325' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>9</tspan>, <tspan fill='gray'>11</tspan>]</text>
   <rect x='270' y='285' width='135' height='50' fill='#ccffcc' stroke='gray' stroke-width='2'/>
   <text x='337' y='310' text-anchor='middle' font-weight='bold' class='op-text'>Concat</text>
   <text x='337' y='325' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>13</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>4</tspan>, <tspan fill='gray'>11</tspan>]</text>
@@ -141,7 +141,7 @@
   <text x='337' y='425' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>22</tspan>, <tspan fill='gray'>19</tspan>]</text>
   <rect x='405' y='385' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='472' y='410' text-anchor='middle' font-weight='bold' class='op-text'>DepthToSpace</text>
-  <text x='472' y='425' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>13</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>11</tspan>]</text>
+  <text x='472' y='425' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>11</tspan>, <tspan fill='gray'>13</tspan>]</text>
   <rect x='540' y='385' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='607' y='410' text-anchor='middle' font-weight='bold' class='op-text'>DequantizeLinear</text>
   <text x='607' y='425' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>10</tspan>, <tspan fill='gray'>13</tspan>, <tspan fill='gray'>19</tspan>, <tspan fill='gray'>21</tspan>, <tspan fill='gray'>23</tspan>, <tspan fill='gray'>24</tspan>, <tspan fill='gray'>25</tspan>]</text>
@@ -159,7 +159,7 @@
   <text x='337' y='475' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>11</tspan>]</text>
   <rect x='405' y='435' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='472' y='460' text-anchor='middle' font-weight='bold' class='op-text'>Einsum</text>
-  <text x='472' y='475' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>12</tspan>]</text>
+  <text x='472' y='475' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>12</tspan>]</text>
   <rect x='540' y='435' width='135' height='50' fill='#ccffcc' stroke='gray' stroke-width='2'/>
   <text x='607' y='460' text-anchor='middle' font-weight='bold' class='op-text'>Elu</text>
   <text x='607' y='475' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>22</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>6</tspan>]</text>
@@ -327,7 +327,7 @@
   <text x='607' y='925' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>22</tspan>, <tspan fill='gray'>18</tspan>]</text>
   <rect x='675' y='885' width='135' height='50' fill='#ccffcc' stroke='gray' stroke-width='2'/>
   <text x='742' y='910' text-anchor='middle' font-weight='bold' class='op-text'>Mod</text>
-  <text x='742' y='925' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>13</tspan>, <tspan fill='gray'>10</tspan>]</text>
+  <text x='742' y='925' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>10</tspan>, <tspan fill='gray'>13</tspan>]</text>
   <rect x='0' y='935' width='135' height='50' fill='#ccffcc' stroke='gray' stroke-width='2'/>
   <text x='67' y='960' text-anchor='middle' font-weight='bold' class='op-text'>Mul</text>
   <text x='67' y='975' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>14</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>6</tspan>, <tspan fill='gray'>7</tspan>, <tspan fill='gray'>13</tspan>]</text>
@@ -351,16 +351,16 @@
   <text x='67' y='1025' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>1</tspan>]</text>
   <rect x='135' y='985' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='202' y='1010' text-anchor='middle' font-weight='bold' class='op-text'>OneHot</text>
-  <text x='202' y='1025' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>11</tspan>, <tspan fill='gray'>9</tspan>]</text>
+  <text x='202' y='1025' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>9</tspan>, <tspan fill='gray'>11</tspan>]</text>
   <rect x='270' y='985' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='337' y='1010' text-anchor='middle' font-weight='bold' class='op-text'>Optional</text>
-  <text x='337' y='1025' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>15</tspan>]</text>
+  <text x='337' y='1025' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>15</tspan>]</text>
   <rect x='405' y='985' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='472' y='1010' text-anchor='middle' font-weight='bold' class='op-text'>OptionalGetElement</text>
-  <text x='472' y='1025' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>18</tspan>, <tspan fill='gray'>15</tspan>]</text>
+  <text x='472' y='1025' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>15</tspan>, <tspan fill='gray'>18</tspan>]</text>
   <rect x='540' y='985' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='607' y='1010' text-anchor='middle' font-weight='bold' class='op-text'>OptionalHasElement</text>
-  <text x='607' y='1025' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>18</tspan>, <tspan fill='gray'>15</tspan>]</text>
+  <text x='607' y='1025' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>15</tspan>, <tspan fill='gray'>18</tspan>]</text>
   <rect x='675' y='985' width='135' height='50' fill='#ccffcc' stroke='gray' stroke-width='2'/>
   <text x='742' y='1010' text-anchor='middle' font-weight='bold' class='op-text'>Or</text>
   <text x='742' y='1025' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>7</tspan>, <tspan fill='gray'>1</tspan>]</text>
@@ -414,10 +414,10 @@
   <text x='472' y='1175' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>18</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>11</tspan>, <tspan fill='gray'>13</tspan>]</text>
   <rect x='540' y='1135' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='607' y='1160' text-anchor='middle' font-weight='bold' class='op-text'>ReduceLogSum</text>
-  <text x='607' y='1175' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>18</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>11</tspan>, <tspan fill='gray'>13</tspan>]</text>
+  <text x='607' y='1175' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>11</tspan>, <tspan fill='gray'>13</tspan>, <tspan fill='gray'>18</tspan>]</text>
   <rect x='675' y='1135' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='742' y='1160' text-anchor='middle' font-weight='bold' class='op-text'>ReduceLogSumExp</text>
-  <text x='742' y='1175' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>18</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>11</tspan>, <tspan fill='gray'>13</tspan>]</text>
+  <text x='742' y='1175' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>11</tspan>, <tspan fill='gray'>13</tspan>, <tspan fill='gray'>18</tspan>]</text>
   <rect x='0' y='1185' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='67' y='1210' text-anchor='middle' font-weight='bold' class='op-text'>ReduceMax</text>
   <text x='67' y='1225' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>20</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>11</tspan>, <tspan fill='gray'>12</tspan>, <tspan fill='gray'>13</tspan>, <tspan fill='gray'>18</tspan>]</text>
@@ -450,7 +450,7 @@
   <text x='472' y='1275' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>19</tspan>, <tspan fill='gray'>10</tspan>, <tspan fill='gray'>11</tspan>, <tspan fill='gray'>13</tspan>, <tspan fill='gray'>18</tspan>]</text>
   <rect x='540' y='1235' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='607' y='1260' text-anchor='middle' font-weight='bold' class='op-text'>ReverseSequence</text>
-  <text x='607' y='1275' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>10</tspan>]</text>
+  <text x='607' y='1275' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>10</tspan>]</text>
   <rect x='675' y='1235' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='742' y='1260' text-anchor='middle' font-weight='bold' class='op-text'>RoiAlign</text>
   <text x='742' y='1275' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>22</tspan>, <tspan fill='gray'>10</tspan>, <tspan fill='gray'>16</tspan>]</text>
@@ -537,7 +537,7 @@
   <text x='337' y='1525' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>22</tspan>, <tspan fill='gray'>1</tspan>]</text>
   <rect x='405' y='1485' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='472' y='1510' text-anchor='middle' font-weight='bold' class='op-text'>SpaceToDepth</text>
-  <text x='472' y='1525' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>13</tspan>, <tspan fill='gray'>1</tspan>]</text>
+  <text x='472' y='1525' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>13</tspan>]</text>
   <rect x='540' y='1485' width='135' height='50' fill='#ccffcc' stroke='gray' stroke-width='2'/>
   <text x='607' y='1510' text-anchor='middle' font-weight='bold' class='op-text'>Split</text>
   <text x='607' y='1525' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>18</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>2</tspan>, <tspan fill='gray'>11</tspan>, <tspan fill='gray'>13</tspan>]</text>
@@ -600,7 +600,7 @@
   <text x='742' y='1675' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>14</tspan>]</text>
   <rect x='0' y='1685' width='135' height='50' fill='#ffcccc' stroke='gray' stroke-width='2'/>
   <text x='67' y='1710' text-anchor='middle' font-weight='bold' class='op-text'>Unique</text>
-  <text x='67' y='1725' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>11</tspan>]</text>
+  <text x='67' y='1725' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>28</tspan>, <tspan fill='gray'>11</tspan>]</text>
   <rect x='135' y='1685' width='135' height='50' fill='#ccffcc' stroke='gray' stroke-width='2'/>
   <text x='202' y='1710' text-anchor='middle' font-weight='bold' class='op-text'>Unsqueeze</text>
   <text x='202' y='1725' text-anchor='middle' class='op-text ver-text'>[<tspan fill='blue'>25</tspan>, <tspan fill='gray'>1</tspan>, <tspan fill='gray'>11</tspan>, <tspan fill='gray'>13</tspan>, <tspan fill='gray'>21</tspan>, <tspan fill='gray'>23</tspan>, <tspan fill='gray'>24</tspan>]</text>
